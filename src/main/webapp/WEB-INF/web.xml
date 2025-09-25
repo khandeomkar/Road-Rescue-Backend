@@ -1,0 +1,54 @@
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee 
+                             https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+    <display-name>Road Rescue</display-name>
+
+    <servlet>
+        <servlet-name>RRlogin</servlet-name>
+        <servlet-class>com.roadrescue.RRlogin</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>RRlogin</servlet-name>
+        <url-pattern>/login</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>RRsignup</servlet-name>
+        <servlet-class>com.roadrescue.RRsignup</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>RRsignup</servlet-name>
+        <url-pattern>/signup</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>RRjoinus</servlet-name>
+        <servlet-class>com.roadrescue.RRjoinus</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>RRjoinus</servlet-name>
+        <url-pattern>/joinus</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>RRcontactus</servlet-name>
+        <servlet-class>com.roadrescue.RRcontactus</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>RRcontactus</servlet-name>
+        <url-pattern>/contactus</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>RRsearch</servlet-name>
+        <servlet-class>com.roadrescue.RRsearch</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>RRsearch</servlet-name>
+        <url-pattern>/search</url-pattern>
+    </servlet-mapping>
+
+</web-app>
